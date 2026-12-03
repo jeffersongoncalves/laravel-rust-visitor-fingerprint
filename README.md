@@ -2,6 +2,10 @@
 
 # Laravel Rust Visitor Fingerprint
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-visitor-fingerprint?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-visitor-fingerprint/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-visitor-fingerprint/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-visitor-fingerprint/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-visitor-fingerprint?style=flat-square)](LICENSE.md)
+
 Privacy-first visitor fingerprinting for [Laravel for Rust](https://laravel.com/rust). It covers:
 
 - user-agent parsing (browser, OS and device) and bot detection;
