@@ -1,6 +1,6 @@
 [package]
 name = "laravel-rust-visitor-fingerprint"
-version = "0.1.0"
+version = "0.2.0"
 edition = "2024"
 rust-version = "1.99"
 description = "Privacy-first visitor fingerprinting for Laravel for Rust: UA parsing, bot detection, IP hashing, referers, geo-IP, VPN checks"
@@ -10,7 +10,7 @@ keywords = ["laravel", "analytics", "privacy", "bot-detection", "geoip"]
 
 [dependencies]
 hex = "0.4.3"
-laravel-rust = { version = "0.1.3", default-features = false }
+laravel-rust = { version = "0.2.0", default-features = false }
 regex = "1.13.2"
 serde_json = "1.0.154"
 sha2 = "0.11.3"
