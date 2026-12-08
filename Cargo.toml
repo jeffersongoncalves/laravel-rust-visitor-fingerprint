@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-visitor-fingerprint"
+name = "jeffersongoncalves-laravel-rust-visitor-fingerprint"
 version = "0.2.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "Privacy-first visitor fingerprinting for Laravel for Rust: UA par
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-visitor-fingerprint"
 keywords = ["laravel", "analytics", "privacy", "bot-detection", "geoip"]
+
+[lib]
+name = "laravel_rust_visitor_fingerprint"
 
 [dependencies]
 hex = "0.4.3"

@@ -22,7 +22,7 @@ Rust port of [jeffersongoncalves/laravel-visitor-fingerprint](https://github.com
 
 ```toml
 [dependencies]
-laravel-rust-visitor-fingerprint = "0.2"
+jeffersongoncalves-laravel-rust-visitor-fingerprint = "0.2"
 ```
 
 ```rust
